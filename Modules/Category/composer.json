@@ -1,0 +1,19 @@
+{
+    "name": "elva/category",
+    "description": "",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Category\\": ""
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Category\\app\\Providers\\CategoryServiceProvider"
+            ]
+        }
+    },
+    "version": "1.0.0",
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,19 @@
+{
+    "name": "elva/product",
+
+    "autoload": {
+        "psr-4": {
+            "Modules\\Product\\": ""
+        }
+    },
+    "extra": {
+        "laravel" : {
+            "providers" : [
+                "Modules\\Product\\app\\Providers\\ProductServiceProvider"
+            ]
+        }
+    },
+    "version": "1.0.0",
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

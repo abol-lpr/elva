@@ -1,0 +1,19 @@
+{
+    "name": "elva/user",
+    "description": "User Module",
+    "autoload": {
+        "psr-4": {
+            "Modules\\User\\": ""
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\User\\app\\Providers\\UserServiceProvider"
+            ]
+        }
+    },
+    "version": "1.0.0",
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

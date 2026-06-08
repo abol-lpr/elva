@@ -1,0 +1,16 @@
+{
+    "name": "services/rolepermission",
+    "description": "",
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\RolePermission\\app\\Providers\\RolePermissionServiceProvider"
+            ]
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\RolePermission\\": "app/"
+        }
+    }
+}

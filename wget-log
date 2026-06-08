@@ -1,0 +1,9 @@
+--2026-06-03 17:51:41--  https://github.com/v2rayA/v2rayA/releases/latest/download/v2raya-linux-amd64.deb
+Resolving github.com (github.com)... 140.82.121.4
+Connecting to github.com (github.com)|140.82.121.4|:443... connected.
+HTTP request sent, awaiting response... No data received.
+Retrying.
+
+--2026-06-03 17:52:28--  (try: 2)  https://github.com/v2rayA/v2rayA/releases/latest/download/v2raya-linux-amd64.deb
+Connecting to github.com (github.com)|140.82.121.4|:443... connected.
+Unable to establish SSL connection.

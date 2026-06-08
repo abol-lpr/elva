@@ -1,0 +1,15 @@
+{
+    "name": "elva/file",
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\File\\app\\Providers\\FileServiceProvider"
+            ]
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\File\\": ""
+        }
+    }
+}
